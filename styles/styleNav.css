@@ -27,7 +27,7 @@
 
    font-weight: 800;
 
-   -webkit-text-stroke: 0.1rem var(--nav-link-color); /*Толщина и цвет контура через пробел*/
+   /*-webkit-text-stroke: 0.1rem var(--nav-link-color); /*Толщина и цвет контура через пробел*/
    font-family: var(--font-family-caviar-dreams);
    letter-spacing: 0.7rem;
    font-size: 1.5rem;
