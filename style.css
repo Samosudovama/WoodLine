@@ -1,12 +1,12 @@
-@import url(/styles/styleFonts.css);
-@import url(/styles/styleHeader.css);
-@import url(/styles/styleNav.css);
-@import url(/styles/styleFooter.css);
-@import url(/styles/styleBurger.css);
-@import url(/styles/styleProducts.css);
-@import url(/styles/styleMap.css);
-@import url(/styles/styleGallery.css);
-@import url(/styles/styleAdaptiveLayout.css);
+@import url(styles/styleFonts.css);
+@import url(styles/styleHeader.css);
+@import url(styles/styleNav.css);
+@import url(styles/styleFooter.css);
+@import url(styles/styleBurger.css);
+@import url(styles/styleProducts.css);
+@import url(styles/styleMap.css);
+@import url(styles/styleGallery.css);
+@import url(styles/styleAdaptiveLayout.css);
 
 :root {
    /*Средней жирности с засечками для заголовков шрифтов*/
