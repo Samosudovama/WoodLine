@@ -1,9 +1,9 @@
 export const servicesData = {
    title: `<header>
-               <img src="/imgs/NavBakgrImg.png" alt="" />
+               <img src="imgs/NavBakgrImg.png" alt="" />
                <div class="headerLogo">
                   <div class="headerLogoImg">
-                     <img src="/imgs/WoodLineLogo.png" alt="" />
+                     <img src="imgs/WoodLineLogo.png" alt="" />
                   </div>
                </div>
             </header></br>
@@ -18,7 +18,7 @@ export const servicesData = {
             
                <!-- Карточка_1 -->
                <div class="products_card">
-                  <div><img src="/imgs/imgsProducts/A.jpg" alt="Стол" /></div>
+                  <div><img src="imgs/imgsProducts/A.jpg" alt="Стол" /></div>
                   <!-- Обертка для текстового контента карточки_1 -->
                   <div class="products_card_txt_wrapp">
                      <div class="products_card_txt">
@@ -38,7 +38,7 @@ export const servicesData = {
                </div>
                <!-- Карточка_2 -->
                <div class="products_card">
-                  <div><img src="/imgs/imgsProducts/B.jpg" alt="" /></div>
+                  <div><img src="imgs/imgsProducts/B.jpg" alt="" /></div>
                   <!-- Обертка для текстового контента карточки_2 -->
                   <div class="products_card_txt_wrapp">
                      <div class="products_card_txt">
@@ -55,7 +55,7 @@ export const servicesData = {
                </div>
                <!-- Карточка_3 -->
                <div class="products_card">
-                  <div><img src="/imgs/imgsProducts/C.jpg" alt="" /></div>
+                  <div><img src="imgs/imgsProducts/C.jpg" alt="" /></div>
                   <!-- Обертка для текстового контента карточки_3 -->
                   <div class="products_card_txt_wrapp">
                      <div class="products_card_txt">
@@ -72,7 +72,7 @@ export const servicesData = {
                </div>
                <!-- Карточка_4 -->
                <div class="products_card">
-                  <div><img src="/imgs/imgsProducts/D.jpg" alt="" /></div>
+                  <div><img src="imgs/imgsProducts/D.jpg" alt="" /></div>
                   <div class="products_card_txt_wrapp">
                      <div class="products_card_txt">
                         Деревянная лестница — надёжность и эстетика в каждой
