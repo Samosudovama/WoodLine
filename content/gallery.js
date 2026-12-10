@@ -1,9 +1,9 @@
 export const galleryData = {
    title: `<header>
-               <img src="/imgs/NavBakgrImg.png" alt="" />
+               <img src="imgs/NavBakgrImg.png" alt="" />
                <div class="headerLogo">
                   <div class="headerLogoImg">
-                     <img src="/imgs/WoodLineLogo.png" alt="" />
+                     <img src="imgs/WoodLineLogo.png" alt="" />
                   </div>
                </div>
             </header></br>
